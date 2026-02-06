@@ -1,0 +1,11 @@
+{
+  "apiUrl": "http://localhost:3000/api/upload/direct",
+  "customDomain": "",
+  "uploadSettings": {
+    "nameTemplate": "{year}/{month}/{day}/{md5}.{extName}",
+    "uploadPrefix": "",
+    "imageQuality": "85",
+    "imageSizeLimit": "1280",
+    "duplicateHandle": "auto"
+  }
+}

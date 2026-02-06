@@ -1,0 +1,21 @@
+{
+  "name": "minio-typora-uploader",
+  "version": "1.0.0",
+  "description": "MinIO图片上传工具 - Typora专用",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "pkg . --targets node18-win-x64 --output minio-uploader.exe"
+  },
+  "keywords": ["minio", "typora", "image", "upload"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
